@@ -41,5 +41,5 @@ This project is a simple yet powerful network port scanner that allows users to 
 ## 📥 Installation
 
 ```bash
-git clone https://github.com/yourusername/nmap_portscan_gui.git
+git clone https://github.com/AdarshaJash/VOIS-AICTE-Batch-3-Internship_March-2026-Cyber-Security-/tree/main
 cd nmap_portscan_gui
